@@ -1,8 +1,8 @@
 import express from "express";
-import crypto from "crypto";
-import { DB } from "./database/index.js";
-import { redis } from "./database/redis.js";
-import { generateCode, getMaxId } from "./utils.js";
+// import crypto from "crypto";
+// import { DB } from "./database/index.js";
+// import { redis } from "./database/redis.js";
+// import { generateCode, getMaxId } from "./utils.js";
 
 const app = express();
 

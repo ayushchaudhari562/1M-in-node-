@@ -1,8 +1,8 @@
 import Fastify from "fastify";
-import crypto from "crypto";
-import { DB } from "./database/index.js";
-import { redis } from "./database/redis.js";
-import { generateCode, getMaxId } from "./utils.js";
+// import crypto from "crypto";
+// import { DB } from "./database/index.js";
+// import { redis } from "./database/redis.js";
+// import { generateCode, getMaxId } from "./utils.js";
 
 const app = Fastify({ bodyLimit: 1024 * 1024 });
 

@@ -1,5 +1,5 @@
 import crypto from "crypto";
-import { redis } from "./database/redis.js";
+// import { redis } from "./database/redis.js";
 
 const generateCode = () => {
   // 375 random bytes becomes 500 Base64 characters
