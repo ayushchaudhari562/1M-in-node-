@@ -8,7 +8,7 @@ module.exports = {
       instances: "max",
       exec_mode: "cluster",
       env: {
-        NODE_ENV: "production",
+        NODE_ENV: "development",
         REDIS_CLUSTER: "false", // Set to "true" to enable Redis Cluster, otherwise it will use a single Redis instance
         PG_CONNECT: "true", // Set to "true" to enable PostgreSQL connection
       },

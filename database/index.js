@@ -12,6 +12,8 @@ export const pool = shouldConnect
       database: keys.dbDatabase,
       password: keys.dbPassword,
       port: keys.dbPort,
+      max : 20,
+      connectionTimeoutMillis: 2000,
       ssl:
         process.env.NODE_ENV === "production"
           ? {
